@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Human-Centered AI Transformation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Styles */
+        body {
+            font-family: 'Lora', serif;
+            color: #003B49; /* Deep Sea Blue */
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Inter', sans-serif;
+        }
+        .bg-deep-sea-blue { background-color: #003B49; }
+        .text-deep-sea-blue { color: #003B49; }
+        .bg-terracotta { background-color: #B85B48; }
+        .text-terracotta { color: #B85B48; }
+        .bg-soft-gold { background-color: #D4A26A; }
+        .text-soft-gold { color: #D4A26A; }
+        .bg-cool-gray { background-color: #F3F4F6; } /* Tailwind's gray-100 for a similar feel */
+        .border-soft-gold { border-color: #D4A26A; }
+
+        /* Accordion styles */
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-out;
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="nav-link text-xl font-bold text-deep-sea-blue">
+                Human-Centered AI Transformation
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="nav-link text-deep-sea-blue hover:text-terracotta transition duration-300">Home</a>
+                <a href="#about" class="nav-link text-deep-sea-blue hover:text-terracotta transition duration-300">About</a>
+                <a href="#program" class="nav-link text-deep-sea-blue hover:text-terracotta transition duration-300">Program</a>
+                <a href="#contact" class="nav-link text-deep-sea-blue hover:text-terracotta transition duration-300">Contact</a>
+            </div>
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-deep-sea-blue focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <a href="#home" class="nav-link block py-2 px-6 text-sm text-deep-sea-blue hover:bg-cool-gray">Home</a>
+            <a href="#about" class="nav-link block py-2 px-6 text-sm text-deep-sea-blue hover:bg-cool-gray">About</a>
+            <a href="#program" class="nav-link block py-2 px-6 text-sm text-deep-sea-blue hover:bg-cool-gray">Program</a>
+            <a href="#contact" class="nav-link block py-2 px-6 text-sm text-deep-sea-blue hover:bg-cool-gray">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home Page -->
+        <section id="home" class="page-section">
+            <!-- Hero Section -->
+            <div class="bg-cool-gray">
+                <div class="container mx-auto px-6 py-20 md:py-32 text-center">
+                    <h1 class="text-4xl md:text-6xl font-black text-deep-sea-blue mb-4 leading-tight">Leading People Through Progress.</h1>
+                    <p class="text-lg md:text-xl max-w-3xl mx-auto mb-8">The AI revolution is here. While others focus on code, the most successful leaders master the complex human dynamics of transformation.</p>
+                    <div class="space-x-4">
+                        <a href="#program" class="bg-terracotta text-white font-bold py-3 px-8 rounded-lg hover:bg-opacity-90 transition duration-300">Explore the Program</a>
+                        <a href="#about" class="bg-transparent border-2 border-terracotta text-terracotta font-bold py-3 px-8 rounded-lg hover:bg-terracotta hover:text-white transition duration-300">Read Our Philosophy</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Problem/Solution Section -->
+            <div class="container mx-auto px-6 py-20">
+                <div class="text-center max-w-3xl mx-auto">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Is Your AI Investment Failing to Deliver?</h2>
+                    <p class="text-lg mb-8">You might be seeing...</p>
+                    <div class="grid md:grid-cols-3 gap-8 text-left">
+                        <div class="bg-cool-gray p-6 rounded-lg">
+                            <h3 class="font-bold text-xl mb-2 text-terracotta">Resistance & Anxiety</h3>
+                            <p>Noticeable friction and fear among employees when new AI tools are introduced.</p>
+                        </div>
+                        <div class="bg-cool-gray p-6 rounded-lg">
+                            <h3 class="font-bold text-xl mb-2 text-terracotta">Low Adoption</h3>
+                            <p>Expensive, powerful systems being underutilized or ignored by the teams they're meant to help.</p>
+                        </div>
+                        <div class="bg-cool-gray p-6 rounded-lg">
+                            <h3 class="font-bold text-xl mb-2 text-terracotta">Decreased Morale</h3>
+                            <p>A drop in psychological safety and team cohesion as people worry about their future relevance.</p>
+                        </div>
+                    </div>
+                    <p class="mt-8 text-xl">The problem isn't the technology. <span class="font-bold">It's the unaddressed human element.</span></p>
+                </div>
+            </div>
+
+            <!-- How We Are Different Section -->
+            <div class="bg-deep-sea-blue text-white">
+                <div class="container mx-auto px-6 py-20 text-center">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-12">We Don't Teach Tech. We Transform Leaders.</h2>
+                    <div class="grid md:grid-cols-3 gap-12">
+                        <div>
+                            <div class="bg-white/10 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                                <!-- Icon Placeholder -->
+                                <svg class="w-10 h-10 text-soft-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-2">T-Group Insight</h3>
+                            <p>Learn to see the "here-and-now" dynamics that drive team behavior.</p>
+                        </div>
+                        <div>
+                            <div class="bg-white/10 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                                <!-- Icon Placeholder -->
+                                <svg class="w-10 h-10 text-soft-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-2">Psychoanalytic Depth</h3>
+                            <p>Understand the unspoken fears and resistances that block progress.</p>
+                        </div>
+                        <div>
+                            <div class="bg-white/10 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                                <!-- Icon Placeholder -->
+                                <svg class="w-10 h-10 text-soft-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-2">Real-World Application</h3>
+                            <p>Bridge workshop insights directly to your most pressing business challenges.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Proof Section -->
+            <div class="container mx-auto px-6 py-20 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Trusted by Leaders Navigating Change.</h2>
+                <div class="max-w-3xl mx-auto">
+                    <div class="bg-cool-gray p-8 rounded-lg italic">
+                        <p class="text-xl mb-4">"This program fundamentally changed how I see my role. I went from managing a tech rollout to leading a human transformation."</p>
+                        <p class="font-bold not-italic">- Jane Doe, VP of Innovation, TechCorp</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Final CTA -->
+            <div class="bg-terracotta text-white">
+                <div class="container mx-auto px-6 py-20 text-center">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Lead the Human Side of AI?</h2>
+                    <p class="max-w-2xl mx-auto mb-8">Take the first step. Let's discuss how a human-centered approach can unlock the true potential of your AI strategy.</p>
+                    <a href="#contact" class="bg-white text-terracotta font-bold py-3 px-8 rounded-lg hover:bg-opacity-90 transition duration-300">Schedule an Executive Briefing</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Page -->
+        <section id="about" class="page-section hidden">
+             <div class="bg-cool-gray py-20">
+                <div class="container mx-auto px-6 text-center">
+                    <h1 class="text-4xl md:text-5xl font-black text-deep-sea-blue mb-4">Why We Exist.</h1>
+                    <p class="text-lg md:text-xl max-w-3xl mx-auto italic text-terracotta">"Our approach is born from decades of experience in psychology and leadership development, applied to the most urgent challenge of our time."</p>
+                </div>
+            </div>
+            <div class="container mx-auto px-6 py-20 grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-4">Our Story & Philosophy</h2>
+                    <p class="mb-4">We watched for years as brilliant, expensive technology initiatives failed for one reason: they ignored the people. Change isn't a software update; it's a deeply personal and collective psychological journey. The anxiety, the power shifts, the fear of irrelevance—these are not bugs in the system, they *are* the system.</p>
+                    <p class="mb-4">This program was born from that observation. We created it by synthesizing two of the most powerful tools for understanding human systems: the raw, real-time feedback of **T-Groups** and the profound depth of **modern group psychoanalysis**. Our goal isn't to manage change, but to create leaders who can contain the emotional turbulence of transformation and guide their teams through it with courage and clarity.</p>
+                    <p class="font-bold text-terracotta">Leading People Through Progress.</p>
+                </div>
+                <div>
+                     <img src="https://placehold.co/600x400/003B49/FFFFFF?text=Team" alt="A diverse group of professionals in a collaborative meeting" class="rounded-lg shadow-xl">
+                </div>
+            </div>
+            
+            <div class="bg-deep-sea-blue text-white py-20">
+                <div class="container mx-auto px-6">
+                    <h2 class="text-3xl font-bold text-center mb-12">What We Believe About Change</h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <div class="text-center">
+                            <h3 class="text-xl font-bold text-soft-gold mb-2">Resistance is Data</h3>
+                            <p>It's not an obstacle to be crushed, but valuable information about a team's unspoken needs and fears.</p>
+                        </div>
+                         <div class="text-center">
+                            <h3 class="text-xl font-bold text-soft-gold mb-2">Safety is the Bedrock</h3>
+                            <p>True innovation and adaptation are impossible without a foundation of deep psychological safety.</p>
+                        </div>
+                         <div class="text-center">
+                            <h3 class="text-xl font-bold text-soft-gold mb-2">Leadership is Live</h3>
+                            <p>The most important leadership moments happen in the "here-and-now," not in a pre-planned presentation.</p>
+                        </div>
+                         <div class="text-center">
+                            <h3 class="text-xl font-bold text-soft-gold mb-2">Self-Awareness is Key</h3>
+                            <p>In the AI era, understanding your own impact on a group is the most critical leadership skill.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container mx-auto px-6 py-20">
+                <h2 class="text-3xl font-bold text-center mb-12">Your Guides on the Journey</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Facilitator 1 -->
+                    <div class="text-center">
+                        <img src="https://placehold.co/200x200/B85B48/FFFFFF?text=Facilitator" alt="Facilitator 1" class="w-40 h-40 rounded-full mx-auto mb-4 shadow-lg">
+                        <h3 class="text-xl font-bold">Dr. Alistair Finch</h3>
+                        <p class="text-terracotta mb-2">Group Analyst & Leadership Theorist</p>
+                        <p class="text-sm">Alistair combines 20 years of clinical psychoanalytic practice with a passion for applying group dynamics to corporate boardrooms.</p>
+                    </div>
+                    <!-- Facilitator 2 -->
+                    <div class="text-center">
+                        <img src="https://placehold.co/200x200/003B49/FFFFFF?text=Facilitator" alt="Facilitator 2" class="w-40 h-40 rounded-full mx-auto mb-4 shadow-lg">
+                        <h3 class="text-xl font-bold">Priya Sharma</h3>
+                        <p class="text-terracotta mb-2">T-Group Facilitator & Fortune 500 Coach</p>
+                        <p class="text-sm">Priya is a master facilitator who has spent a decade helping executives at top tech companies build self-awareness and lead with impact.</p>
+                    </div>
+                     <!-- Facilitator 3 -->
+                    <div class="text-center">
+                        <img src="https://placehold.co/200x200/D4A26A/FFFFFF?text=Facilitator" alt="Facilitator 3" class="w-40 h-40 rounded-full mx-auto mb-4 shadow-lg">
+                        <h3 class="text-xl font-bold">Ben Carter</h3>
+                        <p class="text-terracotta mb-2">Change Strategist & Ethicist</p>
+                        <p class="text-sm">Ben brings a strategic lens, helping leaders connect the deep psychological work to tangible business outcomes and ethical considerations.</p>
+                    </div>
+                </div>
+                 <div class="text-center mt-16">
+                    <a href="#program" class="bg-terracotta text-white font-bold py-3 px-8 rounded-lg hover:bg-opacity-90 transition duration-300">View the Program</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Program Page -->
+        <section id="program" class="page-section hidden">
+            <div class="bg-cool-gray py-20">
+                <div class="container mx-auto px-6 text-center">
+                    <h1 class="text-4xl md:text-5xl font-black text-deep-sea-blue mb-4">The Human-Centered AI Transformation</h1>
+                    <p class="text-lg md:text-xl max-w-3xl mx-auto italic text-terracotta">"This is not a seminar; it's an intensive, experiential laboratory for developing the leadership skills to navigate the future."</p>
+                </div>
+            </div>
+
+            <div class="container mx-auto px-6 py-20">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-3xl font-bold mb-4">This Program is for Leaders Who Need To...</h2>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-terracotta mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span>Drive adoption of new AI tools <span class="font-bold">without alienating their teams.</span></span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-terracotta mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span>Diagnose and address the <span class="font-bold">root cause of resistance</span> to change.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-terracotta mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span>Foster psychological safety during times of <span class="font-bold">high uncertainty.</span></span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-6 h-6 text-terracotta mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <span>Build <span class="font-bold">resilient, adaptable teams</span> ready for the future of work.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-deep-sea-blue text-white p-8 rounded-lg shadow-xl">
+                        <h3 class="text-2xl font-bold mb-4 text-soft-gold">Program Overview</h3>
+                        <p>This immersive 5-day experience is designed for senior leaders, VPs, and directors tasked with steering their departments through significant technological and cultural shifts. You will leave not with a manual for AI, but with a profound understanding of human systems and a heightened capacity to lead them through ambiguity and transformation.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-cool-gray py-20">
+                <div class="container mx-auto px-6">
+                    <h2 class="text-3xl font-bold text-center mb-12">A Day-by-Day Look at the Transformation</h2>
+                    <div class="max-w-3xl mx-auto" id="accordion-container">
+                        <!-- Accordion Item 1 -->
+                        <div class="border-b border-gray-300">
+                            <button class="accordion-button w-full text-left py-4 px-2 flex justify-between items-center focus:outline-none">
+                                <span class="text-xl font-bold text-deep-sea-blue">Day 1: Building the Container: Trust & Safety</span>
+                                <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="accordion-content">
+                                <p class="p-4 text-gray-700">Establish a foundation of psychological safety and introduce the core method of observing group process in the "here-and-now."</p>
+                            </div>
+                        </div>
+                        <!-- Accordion Item 2 -->
+                        <div class="border-b border-gray-300">
+                            <button class="accordion-button w-full text-left py-4 px-2 flex justify-between items-center focus:outline-none">
+                                <span class="text-xl font-bold text-deep-sea-blue">Day 2: The Here-and-Now: Dynamics of Change</span>
+                                <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="accordion-content">
+                                <p class="p-4 text-gray-700">Deepen the focus on real-time interactions and link them to the theme of AI-driven change by introducing a simulated external threat.</p>
+                            </div>
+                        </div>
+                        <!-- Accordion Item 3 -->
+                        <div class="border-b border-gray-300">
+                            <button class="accordion-button w-full text-left py-4 px-2 flex justify-between items-center focus:outline-none">
+                                <span class="text-xl font-bold text-deep-sea-blue">Day 3: Resistance & Projection: Understanding Reactions</span>
+                                <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="accordion-content">
+                                <p class="p-4 text-gray-700">Use a psychoanalytic lens to understand the powerful, often irrational, emotional reactions to AI, moving beyond surface-level complaints.</p>
+                            </div>
+                        </div>
+                        <!-- Accordion Item 4 -->
+                        <div class="border-b border-gray-300">
+                            <button class="accordion-button w-full text-left py-4 px-2 flex justify-between items-center focus:outline-none">
+                                <span class="text-xl font-bold text-deep-sea-blue">Day 4: Bridging & Interpretation: From Insight to Action</span>
+                                <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="accordion-content">
+                                <p class="p-4 text-gray-700">Systematically connect the insights from the group to the participants' real-world leadership challenges using the "bridging" technique.</p>
+                            </div>
+                        </div>
+                        <!-- Accordion Item 5 -->
+                        <div class="border-b border-gray-300">
+                            <button class="accordion-button w-full text-left py-4 px-2 flex justify-between items-center focus:outline-none">
+                                <span class="text-xl font-bold text-deep-sea-blue">Day 5: Integration: Leading the Future</span>
+                                <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </button>
+                            <div class="accordion-content">
+                                <p class="p-4 text-gray-700">Consolidate the learning, exchange impactful feedback, and translate insights into concrete leadership commitments and action plans.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container mx-auto px-6 py-20">
+                 <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="bg-terracotta/10 p-8 rounded-lg">
+                        <h2 class="text-3xl font-bold mb-4 text-terracotta">Sustaining the Change</h2>
+                        <h3 class="text-2xl font-bold mb-4">A 3-Month Integration Journey</h3>
+                        <p>The workshop is the catalyst, but true change is a process. Our optional post-program coaching ensures the transformation sticks. Through a combination of peer-based "Action Pods" and confidential one-on-one executive coaching, we provide the support and accountability needed to translate powerful insights into lasting behavioral change and measurable ROI.</p>
+                    </div>
+                    <div class="text-center">
+                         <h3 class="text-2xl font-bold mb-4">Logistics & Next Steps</h3>
+                         <p class="mb-8">The 5-day intensive can be delivered on-site at your organization or at a curated off-site location for a more immersive experience. We work with you to tailor the logistics to your team's needs.</p>
+                         <div class="space-y-4 md:space-y-0 md:space-x-4">
+                            <a href="#contact" class="bg-deep-sea-blue text-white font-bold py-3 px-8 rounded-lg hover:bg-opacity-90 transition duration-300 inline-block">Schedule a Discovery Call</a>
+                            <a href="#" class="border-2 border-deep-sea-blue text-deep-sea-blue font-bold py-3 px-8 rounded-lg hover:bg-deep-sea-blue hover:text-white transition duration-300 inline-block">Download Brochure</a>
+                         </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Contact Page -->
+        <section id="contact" class="page-section hidden">
+            <div class="bg-cool-gray py-20">
+                <div class="container mx-auto px-6 text-center">
+                    <h1 class="text-4xl md:text-5xl font-black text-deep-sea-blue mb-4">Let's Start the Conversation.</h1>
+                    <p class="text-lg md:text-xl max-w-3xl mx-auto">Whether you're ready to book an executive briefing or just want to learn more, we're here to help.</p>
+                </div>
+            </div>
+            <div class="container mx-auto px-6 py-20">
+                <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h2 class="text-3xl font-bold mb-4">Get In Touch</h2>
+                        <form id="contact-form">
+                            <div class="mb-4">
+                                <label for="name" class="block mb-1 font-bold">Full Name</label>
+                                <input type="text" id="name" name="name" class="w-full p-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-terracotta" required>
+                            </div>
+                             <div class="mb-4">
+                                <label for="email" class="block mb-1 font-bold">Work Email</label>
+                                <input type="email" id="email" name="email" class="w-full p-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-terracotta" required>
+                            </div>
+                             <div class="mb-4">
+                                <label for="company" class="block mb-1 font-bold">Company Name</label>
+                                <input type="text" id="company" name="company" class="w-full p-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-terracotta">
+                            </div>
+                             <div class="mb-4">
+                                <label for="title" class="block mb-1 font-bold">Job Title</label>
+                                <input type="text" id="title" name="title" class="w-full p-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-terracotta">
+                            </div>
+                             <div class="mb-4">
+                                <label for="challenge" class="block mb-1 font-bold">What challenge are you facing?</label>
+                                <textarea id="challenge" name="challenge" rows="4" class="w-full p-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-terracotta"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-terracotta text-white font-bold py-3 px-8 rounded-lg hover:bg-opacity-90 transition duration-300">Send Inquiry</button>
+                        </form>
+                        <div id="form-success-message" class="hidden mt-4 p-4 bg-green-100 text-green-800 rounded-lg">
+                            Thank you for your inquiry! We will be in touch within one business day.
+                        </div>
+                    </div>
+                    <div class="pt-12">
+                        <div class="bg-deep-sea-blue text-white p-8 rounded-lg">
+                            <h3 class="text-2xl font-bold mb-4 text-soft-gold">What Happens Next?</h3>
+                            <p class="mb-6">Thank you for your interest. We personally review every inquiry and will respond within one business day to schedule an initial discovery call.</p>
+                            <h3 class="text-2xl font-bold mb-4 text-soft-gold">Alternative Methods</h3>
+                            <p class="mb-2">
+                                <span class="font-bold">Email:</span> contact@human-centered.ai
+                            </p>
+                            <p>
+                                <span class="font-bold">Phone:</span> (555) 123-4567
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-deep-sea-blue text-white/70">
+        <div class="container mx-auto px-6 py-8 text-center">
+            <p>&copy; 2025 The Human-Centered AI Transformation. All Rights Reserved.</p>
+            <p class="text-sm mt-2">Leading People Through Progress.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const pageSections = document.querySelectorAll('.page-section');
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            function showPage(targetId) {
+                pageSections.forEach(section => {
+                    if (section.id === targetId) {
+                        section.classList.remove('hidden');
+                    } else {
+                        section.classList.add('hidden');
+                    }
+                });
+                window.scrollTo(0, 0);
+            }
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    showPage(targetId);
+                    // Close mobile menu on click
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+
+            mobileMenuButton.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+            
+            // Accordion functionality
+            const accordionButtons = document.querySelectorAll('.accordion-button');
+            accordionButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const content = button.nextElementSibling;
+                    const icon = button.querySelector('svg');
+
+                    // Close other accordions
+                    accordionButtons.forEach(otherButton => {
+                        if (otherButton !== button) {
+                            otherButton.nextElementSibling.style.maxHeight = null;
+                            otherButton.querySelector('svg').classList.remove('rotate-180');
+                        }
+                    });
+
+                    // Toggle current accordion
+                    if (content.style.maxHeight) {
+                        content.style.maxHeight = null;
+                        icon.classList.remove('rotate-180');
+                    } else {
+                        content.style.maxHeight = content.scrollHeight + "px";
+                        icon.classList.add('rotate-180');
+                    }
+                });
+            });
+
+            // Contact Form
+            const contactForm = document.getElementById('contact-form');
+            const successMessage = document.getElementById('form-success-message');
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                successMessage.classList.remove('hidden');
+                contactForm.reset();
+                setTimeout(() => {
+                    successMessage.classList.add('hidden');
+                }, 5000);
+            });
+
+            // Initially show the home page
+            showPage('home');
+        });
+    </script>
+</body>
+</html>
